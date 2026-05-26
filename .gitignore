@@ -1,0 +1,19 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+db/
+
+# macOS
+.DS_Store
+
+# Temp / backups
+*.bak
+/tmp/

@@ -1,0 +1,24 @@
+# Core API
+fastapi>=0.111.0,<0.112
+uvicorn[standard]>=0.29.0,<0.30
+python-multipart>=0.0.9,<0.1
+
+# Data
+pandas>=2.2.0,<3.0
+numpy>=1.26.0,<2.0
+
+# Database
+sqlalchemy>=2.0.0,<3.0
+
+# LLM
+anthropic>=0.40.0,<1.0
+
+# Frontend
+streamlit>=1.35.0,<2.0
+plotly>=5.22.0,<6.0
+
+# HTTP (Streamlit → FastAPI calls)
+requests>=2.32.0,<3.0
+
+# Env
+python-dotenv>=1.0.0,<2.0
